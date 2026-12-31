@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CasePilot | Evidence workbench</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="brand"><span class="logo">CP</span><div>CasePilot <small>OPERATIONS INTELLIGENCE</small></div></div><span class="badge"><i></i> Offline lab</span></header>
+<main>
+<section class="intro"><div class="eyebrow">LOCAL AI AGENT / EVIDENCE WORKBENCH</div><h1>Investigate with evidence,<br>not guesses.</h1><p>Explore fictional depot incidents, calculate performance metrics and inspect exactly which tools and source records support each answer.</p><div class="features"><span>C++20 retrieval</span><span>Trained intent routing</span><span>Bounded read-only tools</span></div></section>
+<div class="layout">
+<aside class="panel"><h2>Research tasks</h2><p class="muted">Select a sample or enter your own question.</p><button class="sample" data-q="Why did delivery delays happen at north depot?"><b>01 / Investigate</b><span>North depot scanner delays →</span></button><button class="sample" data-q="Calculate late delivery rate for south"><b>02 / Measure</b><span>South depot late shipments →</span></button><button class="sample" data-q="Compare north and south depots"><b>03 / Compare</b><span>North vs South performance →</span></button><button class="sample" data-q="What is rollback approval policy?"><b>04 / Policy</b><span>Rollback approval requirements →</span></button><hr><div class="small-note">10 source documents · 12 metric records<br>May 5–7, 2025 · Synthetic data</div></aside>
+<section class="work">
+<form id="ask" class="panel input"><label for="question">Ask a question</label><div class="input-row"><input id="question" maxlength="400" required placeholder="e.g. Compare all depots on 2025-05-06" autocomplete="off"><button type="submit" id="submit">Run agent <span>↗</span></button></div><p class="muted">Use north, south, east or west, and optionally an ISO date.</p></form>
+<div class="panel answer"><div class="row"><h2>Evidence-backed response</h2><span class="status" id="status">Ready</span></div><div id="summary" class="empty">Choose a task to start an investigation.</div><div id="claims" aria-live="polite"></div><div id="limits"></div></div>
+<div class="panel trace"><div class="row"><h2>Agent execution trace</h2><span class="muted" id="budget">0 / 8 tools</span></div><div id="trace" class="empty">Tool calls and results will appear here.</div></div>
+</section>
+<aside class="panel references"><h2>Source records</h2><p class="muted">Click any citation to inspect the original record.</p><div id="refs" class="empty">No sources selected.</div></aside>
+</div>
+<footer>CasePilot · Educational AI-assisted portfolio prototype · No accounts, network calls, external actions, or LLM required. Findings are restricted to synthetic source records.</footer>
+</main><script src="/app.js"></script></body></html>
