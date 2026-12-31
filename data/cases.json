@@ -1,0 +1,29 @@
+{
+  "dataset": "Fictional Northstar Logistics operations lab",
+  "documents": [
+    {"id":"E01","site":"north","kind":"observation","title":"North depot shift log","text":"On May 6, handheld scanner queue latency increased after the overnight software rollout. Parcels accumulated at intake.","date":"2025-05-06"},
+    {"id":"E02","site":"north","kind":"hypothesis","title":"North incident analysis","text":"The shift lead suspects the scanner retry loop contributed to delivery delays. A controlled rollback is recommended; root cause is not yet confirmed.","date":"2025-05-06"},
+    {"id":"E03","site":"north","kind":"observation","title":"North rollback verification","text":"After a software rollback on May 7, median scanner queue latency fell from 14 seconds to 2 seconds. Intake resumed normal processing. Other contributing factors were not ruled out.","date":"2025-05-07"},
+    {"id":"E04","site":"south","kind":"observation","title":"South depot weather log","text":"Road closure warnings during severe rain disrupted outbound vehicle routes on May 6. Dispatch shifted departures by 40 minutes.","date":"2025-05-06"},
+    {"id":"E05","site":"south","kind":"hypothesis","title":"South incident analysis","text":"The dispatch team suspects the road closures contributed to delivery delays. Routing was restored after the warnings cleared.","date":"2025-05-07"},
+    {"id":"E06","site":"east","kind":"observation","title":"East depot capacity log","text":"A scheduled training shift reduced packing capacity on May 6. Supervisor moved available workers to the packing line after noon.","date":"2025-05-06"},
+    {"id":"E07","site":"west","kind":"observation","title":"West depot inspection","text":"West depot reported no abnormal scanner queue latency or route disruption on May 6.","date":"2025-05-06"},
+    {"id":"P01","site":"all","kind":"policy","title":"Incident escalation policy","text":"When a depot records two consecutive late-delivery rates above 20 percent, the supervisor should open an incident review ticket. Record timestamps, observations and unresolved hypotheses.","date":"2025-05-01"},
+    {"id":"P02","site":"all","kind":"policy","title":"Rollback approval policy","text":"A software rollback requires supervisor approval and a documented verification plan. Verify queue latency before and after; never claim causality from correlation alone.","date":"2025-05-01"},
+    {"id":"P03","site":"all","kind":"policy","title":"Customer communication policy","text":"Use verified delivery estimates only. Mark uncertain causes as hypotheses and notify the service lead of unresolved incidents.","date":"2025-05-01"}
+  ],
+  "metrics": [
+    {"id":"M01","site":"north","date":"2025-05-05","shipments":100,"late":9},
+    {"id":"M02","site":"north","date":"2025-05-06","shipments":100,"late":34},
+    {"id":"M03","site":"north","date":"2025-05-07","shipments":100,"late":13},
+    {"id":"M04","site":"south","date":"2025-05-05","shipments":80,"late":8},
+    {"id":"M05","site":"south","date":"2025-05-06","shipments":120,"late":30},
+    {"id":"M06","site":"south","date":"2025-05-07","shipments":100,"late":10},
+    {"id":"M07","site":"east","date":"2025-05-05","shipments":100,"late":6},
+    {"id":"M08","site":"east","date":"2025-05-06","shipments":100,"late":20},
+    {"id":"M09","site":"east","date":"2025-05-07","shipments":100,"late":10},
+    {"id":"M10","site":"west","date":"2025-05-05","shipments":100,"late":5},
+    {"id":"M11","site":"west","date":"2025-05-06","shipments":100,"late":6},
+    {"id":"M12","site":"west","date":"2025-05-07","shipments":100,"late":7}
+  ]
+}

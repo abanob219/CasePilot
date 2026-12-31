@@ -1,0 +1,55 @@
+{
+  "investigate": [
+    "why did delivery delays happen",
+    "what happened at north depot",
+    "investigate scanner incident",
+    "root cause of delay",
+    "explain the incident",
+    "evidence of disruption",
+    "summarize depot observations",
+    "why were parcels delayed",
+    "what caused the incident",
+    "incident analysis"
+  ],
+  "measure": [
+    "calculate late delivery rate",
+    "what percentage of shipments were late",
+    "how many parcels shipped",
+    "total late shipments",
+    "metrics for depot",
+    "measure delivery statistics",
+    "report on-time rate",
+    "show shipment counts",
+    "rate of late deliveries",
+    "calculate weighted percentage",
+    "show north depot shipment counts",
+    "how many shipments were late at east depot",
+    "north shipment metrics",
+    "calculate shipment total for all depots",
+    "on time delivery rate"
+  ],
+  "compare": [
+    "compare north and south depots",
+    "which depot was worse",
+    "difference in lateness between depots",
+    "rank depot late rates",
+    "compare shipment performance",
+    "which site had higher rate",
+    "contrast west and east",
+    "difference between locations",
+    "compare delivery metrics",
+    "side by side comparison"
+  ],
+  "policy": [
+    "what is incident escalation policy",
+    "when should we escalate",
+    "approval requirements for rollback",
+    "what procedure to follow",
+    "customer communication guidelines",
+    "what are the rules",
+    "what does policy require",
+    "when to open incident ticket",
+    "approval for software rollback",
+    "escalation requirements"
+  ]
+}
